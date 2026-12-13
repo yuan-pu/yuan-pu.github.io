@@ -89,11 +89,20 @@ layout: default
           <a class="anchor" id="{{ data[0] }}"></a>
           <div class="card mt-3 p-3">
             <h3 class="card-title font-weight-medium">
-              {% if data[0] == 'publications' %}
-                Selected Publications
-              {% else %}
-                {{ data[0] | capitalize }}
-              {% endif %}
+              {% case data[0] %}
+                {% when 'interests' -%}
+                  Research Interests
+                {% when 'publications' -%}
+                  Selected Publications &amp; Preprints
+                {% when 'work' -%}
+                  Research Experience
+                {% when 'skills' -%}
+                  Technical Skills
+                {% when 'awards' -%}
+                  Awards &amp; Service
+                {% else -%}
+                  {{- data[0] | capitalize }}
+              {% endcase %}
             </h3>
             <div>
               {% case data[0] %}
@@ -107,7 +116,7 @@ layout: default
                   {% include resume/volunteer.liquid %}
                 {% when 'projects' %}
                   {% include resume/projects.liquid %}
-                {% when 'awards' %}
+                {% when 'awards', 'teaching' %}
                   {% include resume/awards.liquid %}
                 {% when 'skills' %}
                   {% include resume/skills.liquid %}
