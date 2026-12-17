@@ -29,12 +29,14 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Hi there!
+I'm a Ph.D. student in Computer Science at Duke University, advised by [Monica Agrawal](https://www.monicaagrawal.com/home). My research is about understanding, evaluating, and improving how large language models behave in practice. Some directions I'm working on:
 
-I'm Yuan Pu (浦媛), a Computer Science Ph.D. student at Duke University advised by Dr. [Monica Agrawal](https://www.monicaagrawal.com/home).
+- **Evaluation and feedback:** measuring how models behave in real use, and using those signals to improve them
+- **Model behavior:** understanding what drives LLM outputs and reasoning
+- **Human-AI interaction:** how people use, trust, and rely on AI systems
 
-My research spans AI for healthcare, language model evaluation, and human-AI interaction. I'm particularly interested in **how AI behavior and interaction design shape users' understanding and decision-making**, and how these interactions can adapt across different users, tasks, and contexts.
+Most of my work so far has been in health, a domain I care a lot about.
 
-Previously, I worked as a Postgraduate Associate at Yale School of Medicine under the mentorship of Dr. [Dennis Shung](https://scholar.google.com/citations?user=N-LePdMAAAAJ&hl=en). I graduated magna cum laude from Brown University in 2023 with a B.S. in Computational Biology, where I completed my honors thesis under the guidance of Dr. [Ritambhara Singh](https://ritambharasingh.com/).
+Before Duke, I spent two years at Yale School of Medicine working with [Dennis Shung](https://scholar.google.com/citations?user=N-LePdMAAAAJ&hl=en), and I received my B.S. in Computational Biology from Brown.
 
-I am looking for internship opportunities for Summer 2027, and would be happy to connect!
+I'm looking for research internships for Summer 2027 (May–August). Feel free to reach out!
