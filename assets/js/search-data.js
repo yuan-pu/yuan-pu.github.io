@@ -18,7 +18,7 @@ ninja.data = [{
           },
         },{id: "nav-cv",
           title: "cv",
-          description: "Last updated - October, 2026",
+          description: "Last updated in December 2026",
           section: "Navigation",
           handler: () => {
             window.location.href = "/cv/";
@@ -456,7 +456,7 @@ ninja.data = [{
         title: 'CV',
         section: 'Socials',
         handler: () => {
-          window.open("/assets/pdf/YuanPu_CV_20261003.pdf", "_blank");
+          window.open("/assets/pdf/YuanPu_CV.pdf", "_blank");
         },
       },{
         id: 'social-email',
